@@ -3,7 +3,7 @@ For Hack Club Advent Day 3!
 
 ![3d-render](3d_render_image.png)
 
-This is a PCB business card with an NFC reader that I made for Hack Club Advent Day 3! The design is inspired by a Pokémon trainer card. I drew a custom silkscreen for this that includes an illustration of me, the fish in my pfp, my name, my socials (insta, github, itch), and my email.
+This is a PCB business card with an NFC tag that I made for Hack Club Advent Day 3! The design is inspired by a Pokémon trainer card. I drew a custom silkscreen for this that includes an illustration of me, the fish in my pfp, my name, my socials (insta, github, itch), and my email.
 
 ![schematic](sch_image.png)
 ![pcb](pcb_image.png)
